@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://dhominy-portfolio.netlify.app">
+  <a href="https://dhominy-web-portfolio.netlify.app">
     <img src="./assets/header.svg" alt="Dhominy Murillo — Web Developer" width="100%" />
   </a>
 
@@ -9,14 +9,11 @@
   <a href="https://www.linkedin.com/in/dhominyy">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://dhominy-portfolio.netlify.app">
-    <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" />
+  <a href="https://dhominy-web-portfolio.netlify.app">
+    <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=netlify&logoColor=38BDF8" alt="Portfolio" />
   </a>
   <a href="mailto:thedhominy@gmail.com">
     <img src="https://img.shields.io/badge/Email-1E293B?style=for-the-badge&logo=gmail&logoColor=34D399" alt="Email" />
-  </a>
-  <a href="https://www.instagram.com/dhominy.san">
-    <img src="https://img.shields.io/badge/Instagram-1E293B?style=for-the-badge&logo=instagram&logoColor=F472B6" alt="Instagram" />
   </a>
 </div>
 
