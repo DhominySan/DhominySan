@@ -1,0 +1,56 @@
+<svg width="860" height="325" viewBox="0 0 860 325" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="stackClip">
+      <rect x="464" y="82" width="356" height="10" rx="5"/>
+    </clipPath>
+  </defs>
+
+  <rect width="860" height="325" rx="14" fill="#090D16"/>
+  <rect x="0.5" y="0.5" width="859" height="324" rx="13.5" stroke="#1E293B"/>
+
+  <!-- Left Card: Commits & Repositories -->
+  <rect x="18" y="18" width="406" height="289" rx="10" fill="#0F1623" stroke="#1E293B"/>
+  <text x="36" y="42" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8">COMMITS &amp; REPOS (PUBLIC + PRIVATE)</text>
+
+  <!-- Private share pill -->
+  <rect x="276" y="27" width="132" height="22" rx="11" fill="#111C2E" stroke="#1E3A5F"/>
+  <text x="342" y="42" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="10" font-weight="600">97% Private Repos</text>
+
+  <!-- 2x2 KPI tiles -->
+  <rect x="36" y="58" width="178" height="62" rx="8" fill="#131C2E" stroke="#1E293B"/>
+  <text x="48" y="77" fill="#64748B" font-family="-apple-system, sans-serif" font-size="11" font-weight="600">Authored Commits</text>
+  <text x="48" y="106" fill="#F8FAFC" font-family="-apple-system, sans-serif" font-size="23" font-weight="800">968</text>
+  <text x="202" y="106" text-anchor="end" fill="#64748B" font-family="ui-monospace, monospace" font-size="10">935 priv</text>
+
+  <rect x="228" y="58" width="178" height="62" rx="8" fill="#131C2E" stroke="#1E293B"/>
+  <text x="240" y="77" fill="#64748B" font-family="-apple-system, sans-serif" font-size="11" font-weight="600">Last 52 Weeks</text>
+  <text x="240" y="106" fill="#38BDF8" font-family="-apple-system, sans-serif" font-size="23" font-weight="800">340</text>
+  <text x="394" y="106" text-anchor="end" fill="#64748B" font-family="ui-monospace, monospace" font-size="10">83d active</text>
+
+  <rect x="36" y="130" width="178" height="62" rx="8" fill="#131C2E" stroke="#1E293B"/>
+  <text x="48" y="149" fill="#64748B" font-family="-apple-system, sans-serif" font-size="11" font-weight="600">Repositories</text>
+  <text x="48" y="178" fill="#F8FAFC" font-family="-apple-system, sans-serif" font-size="23" font-weight="800">58</text>
+  <text x="202" y="178" text-anchor="end" fill="#64748B" font-family="ui-monospace, monospace" font-size="10">11 pub · 47 priv</text>
+
+  <rect x="228" y="130" width="178" height="62" rx="8" fill="#131C2E" stroke="#1E293B"/>
+  <text x="240" y="149" fill="#64748B" font-family="-apple-system, sans-serif" font-size="11" font-weight="600">Best Streak (52w)</text>
+  <text x="240" y="178" fill="#34D399" font-family="-apple-system, sans-serif" font-size="23" font-weight="800">7 days</text>
+
+  <!-- Monthly Velocity Chart -->
+  <text x="36" y="216" fill="#64748B" font-family="ui-monospace, monospace" font-size="10" font-weight="600">12-MONTH COMMIT VELOCITY</text>
+  <rect x="40" y="282" width="18" height="3" rx="3" fill="#1E293B"/><text x="49" y="298" text-anchor="middle" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">D</text><text x="79" y="277" text-anchor="middle" fill="#64748B" font-family="ui-monospace, monospace" font-size="8.5">2</text><rect x="70" y="281" width="18" height="4" rx="3" fill="#0284C7"/><text x="79" y="298" text-anchor="middle" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">J</text><text x="109" y="276" text-anchor="middle" fill="#64748B" font-family="ui-monospace, monospace" font-size="8.5">12</text><rect x="100" y="280" width="18" height="5" rx="3" fill="#0284C7"/><text x="109" y="298" text-anchor="middle" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">F</text><text x="139" y="264" text-anchor="middle" fill="#64748B" font-family="ui-monospace, monospace" font-size="8.5">44</text><rect x="130" y="268" width="18" height="17" rx="3" fill="#0284C7"/><text x="139" y="298" text-anchor="middle" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">M</text><text x="169" y="274" text-anchor="middle" fill="#64748B" font-family="ui-monospace, monospace" font-size="8.5">19</text><rect x="160" y="278" width="18" height="7" rx="3" fill="#0284C7"/><text x="169" y="298" text-anchor="middle" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">A</text><text x="199" y="257" text-anchor="middle" fill="#64748B" font-family="ui-monospace, monospace" font-size="8.5">60</text><rect x="190" y="261" width="18" height="24" rx="3" fill="#0284C7"/><text x="199" y="298" text-anchor="middle" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">M</text><text x="229" y="255" text-anchor="middle" fill="#64748B" font-family="ui-monospace, monospace" font-size="8.5">67</text><rect x="220" y="259" width="18" height="26" rx="3" fill="#0284C7"/><text x="229" y="298" text-anchor="middle" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">J</text><rect x="250" y="282" width="18" height="3" rx="3" fill="#1E293B"/><text x="259" y="298" text-anchor="middle" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">J</text><text x="289" y="277" text-anchor="middle" fill="#64748B" font-family="ui-monospace, monospace" font-size="8.5">11</text><rect x="280" y="281" width="18" height="4" rx="3" fill="#0284C7"/><text x="289" y="298" text-anchor="middle" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">A</text><rect x="310" y="282" width="18" height="3" rx="3" fill="#1E293B"/><text x="319" y="298" text-anchor="middle" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">S</text><text x="349" y="277" text-anchor="middle" fill="#64748B" font-family="ui-monospace, monospace" font-size="8.5">8</text><rect x="340" y="281" width="18" height="4" rx="3" fill="#0284C7"/><text x="349" y="298" text-anchor="middle" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">O</text><text x="379" y="235" text-anchor="middle" fill="#64748B" font-family="ui-monospace, monospace" font-size="8.5">117</text><rect x="370" y="239" width="18" height="46" rx="3" fill="#38BDF8"/><text x="379" y="298" text-anchor="middle" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">N</text>
+
+  <!-- Right Card: Web Stack Footprint -->
+  <rect x="440" y="18" width="402" height="289" rx="10" fill="#0F1623" stroke="#1E293B"/>
+  <text x="464" y="42" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8">WEB STACK FOOTPRINT</text>
+  <text x="464" y="64" fill="#64748B" font-family="-apple-system, sans-serif" font-size="11.5">Codebase distribution across 19 Web &amp; Full-Stack repositories</text>
+
+  <g clip-path="url(#stackClip)">
+    <rect x="464.0" y="82" width="163.6" height="10" fill="#38BDF8"/><rect x="627.6" y="82" width="79.3" height="10" fill="#818CF8"/><rect x="706.9" y="82" width="66.9" height="10" fill="#FBBF24"/><rect x="773.8" y="82" width="42.4" height="10" fill="#FB7185"/><rect x="816.2" y="82" width="3.8" height="10" fill="#F472B6"/>
+  </g>
+
+  <circle cx="470" cy="114" r="4.5" fill="#38BDF8"/><text x="483" y="118" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600">TypeScript</text><rect x="568" y="110" width="136" height="7" rx="3.5" fill="#172033"/><rect x="568" y="110" width="62.5" height="7" rx="3.5" fill="#38BDF8"/><text x="820" y="118" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">46.0% · 715 KB</text><circle cx="470" cy="145" r="4.5" fill="#818CF8"/><text x="483" y="149" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600">CSS</text><rect x="568" y="141" width="136" height="7" rx="3.5" fill="#172033"/><rect x="568" y="141" width="30.3" height="7" rx="3.5" fill="#818CF8"/><text x="820" y="149" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">22.3% · 346 KB</text><circle cx="470" cy="176" r="4.5" fill="#FBBF24"/><text x="483" y="180" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600">JavaScript</text><rect x="568" y="172" width="136" height="7" rx="3.5" fill="#172033"/><rect x="568" y="172" width="25.6" height="7" rx="3.5" fill="#FBBF24"/><text x="820" y="180" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">18.8% · 292 KB</text><circle cx="470" cy="207" r="4.5" fill="#FB7185"/><text x="483" y="211" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600">HTML</text><rect x="568" y="203" width="136" height="7" rx="3.5" fill="#172033"/><rect x="568" y="203" width="16.2" height="7" rx="3.5" fill="#FB7185"/><text x="820" y="211" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">11.9% · 185 KB</text><circle cx="470" cy="238" r="4.5" fill="#F472B6"/><text x="483" y="242" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600">SCSS</text><rect x="568" y="234" width="136" height="7" rx="3.5" fill="#172033"/><rect x="568" y="234" width="6.0" height="7" rx="3.5" fill="#F472B6"/><text x="820" y="242" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">1.1% · 16 KB</text>
+
+  <line x1="464" y1="264" x2="820" y2="264" stroke="#1E293B"/>
+  <text x="464" y="286" fill="#64748B" font-family="ui-monospace, monospace" font-size="10">Also built with: C# · Unity · GameMaker · Python · Java · C</text>
+</svg>
